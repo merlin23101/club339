@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#0B0B0F" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <title>339.club — Party Games Hub</title>
+  <title>339 club — Party Games Hub</title>
   <link rel="canonical" href="https://339.club/" />
-  <meta property="og:title" content="339.club — Party Games Hub" />
+  <meta property="og:title" content="339 club — Party Games Hub" />
 
   <!-- Google Fonts: Syne + Plus Jakarta Sans + JetBrains Mono (tabular clock) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2745,6 +2745,287 @@
     .tr-hand-bar { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 10px 0; }
     .tr-shot-badge-mini { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: rgba(245, 158, 11, 0.18); border: 1px solid rgba(245, 158, 11, 0.45); color: #FDE68A; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 800; }
 
+
+    /* =================================================================
+     * 339 CLUB — ULTRA-PREMIUM NIGHTCLUB LUXURY OVERHAUL
+     * ================================================================= */
+    :root {
+      --glass-border: rgba(255, 255, 255, 0.11);
+      --glass-top: rgba(255, 255, 255, 0.16);
+      --luxury-shadow: 0 22px 54px -16px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.05);
+    }
+    body {
+      background:
+        radial-gradient(ellipse 90% 45% at 50% -15%, rgba(139, 92, 246, 0.18), transparent 62%),
+        radial-gradient(ellipse 55% 40% at 92% 96%, rgba(236, 72, 153, 0.13), transparent 62%),
+        radial-gradient(ellipse 45% 35% at 8% 72%, rgba(245, 158, 11, 0.07), transparent 60%),
+        #07070B;
+    }
+    .app-header {
+      background: rgba(7, 7, 11, 0.78);
+      backdrop-filter: blur(26px) saturate(160%);
+      -webkit-backdrop-filter: blur(26px) saturate(160%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+    }
+    .brand { gap: 9px; align-items: center; }
+    .brand-num {
+      height: 33px;
+      padding: 0 12px;
+      border-radius: 11px;
+      font-family: var(--font-body);
+      font-weight: 800;
+      font-size: 0.98rem;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #9333EA 0%, #EC4899 100%);
+      box-shadow: 0 6px 22px -4px rgba(236, 72, 153, 0.55), inset 0 1px 0 rgba(255,255,255,0.34);
+    }
+    .brand-word {
+      height: 33px;
+      font-family: var(--font-body);
+      font-weight: 800;
+      font-size: 1.16rem;
+      letter-spacing: -0.03em;
+      background: linear-gradient(100deg, #FFFFFF 0%, #EDE9FE 55%, #FBCFE8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .card {
+      position: relative;
+      background: linear-gradient(168deg, rgba(25, 24, 40, 0.82) 0%, rgba(13, 13, 22, 0.9) 100%);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 20px;
+      box-shadow: var(--luxury-shadow), inset 0 1px 0 var(--glass-top);
+      transition: border-color 0.25s ease;
+    }
+    .section-title {
+      font-family: var(--font-body);
+      font-weight: 800;
+      letter-spacing: -0.028em;
+    }
+    .btn {
+      border-radius: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      transition: transform 0.16s ease, filter 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+      box-shadow: 0 12px 30px -8px rgba(139, 92, 246, 0.6), inset 0 1px 0 rgba(255,255,255,0.28);
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #F6DC9D 0%, #E5A93B 55%, #C97D16 100%);
+      color: #09090D;
+      box-shadow: 0 12px 32px -8px rgba(245, 158, 11, 0.55), inset 0 1px 0 rgba(255,255,255,0.48);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.045);
+      border-color: rgba(255, 255, 255, 0.13);
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.095);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+    .input {
+      background: rgba(8, 8, 14, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+    }
+    .bottom-nav {
+      background: rgba(10, 10, 18, 0.88);
+      backdrop-filter: blur(28px) saturate(160%);
+      -webkit-backdrop-filter: blur(28px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255,255,255,0.1);
+    }
+    .nav-btn {
+      font-weight: 700;
+      color: rgba(190, 190, 212, 0.76);
+    }
+    .nav-btn.active {
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    /* COMPLETELY REDESIGNED LUXURY PRISM SHOT SPINNER */
+    .chosen-card {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(246, 220, 157, 0.16) 0%, transparent 52%),
+        radial-gradient(circle at 50% 48%, rgba(139, 92, 246, 0.15) 0%, transparent 58%),
+        linear-gradient(175deg, rgba(16, 15, 26, 0.96) 0%, rgba(7, 7, 12, 0.99) 100%);
+      border: 1px solid rgba(246, 220, 157, 0.34);
+      border-radius: 30px;
+      box-shadow: 0 32px 76px rgba(0, 0, 0, 0.82), inset 0 1px 0 rgba(255, 243, 210, 0.28);
+    }
+    .chosen-live-ticker {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-width: 170px;
+      padding: 6px 16px;
+      margin: 4px auto 6px;
+      border-radius: 999px;
+      background: rgba(12, 11, 20, 0.86);
+      border: 1px solid rgba(246, 220, 157, 0.38);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255,255,255,0.1);
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #FFF4D6;
+      letter-spacing: 0.01em;
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.15s;
+    }
+    .chosen-live-ticker.hot {
+      border-color: #EC4899;
+      box-shadow: 0 0 26px rgba(236, 72, 153, 0.48);
+    }
+    .chosen-live-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: #E8C77B;
+      box-shadow: 0 0 10px #E8C77B;
+    }
+    .chosen-live-ticker.hot .chosen-live-dot {
+      background: #EC4899;
+      box-shadow: 0 0 12px #EC4899;
+    }
+    .chronograph-wrap {
+      width: min(352px, 88vw);
+      height: min(352px, 88vw);
+      margin: 10px auto 18px;
+    }
+    .chosen-canvas {
+      box-shadow:
+        0 28px 68px rgba(0, 0, 0, 0.88),
+        0 0 0 1px rgba(246, 220, 157, 0.28),
+        0 0 42px -12px rgba(139, 92, 246, 0.38);
+    }
+    .chosen-pointer {
+      top: -16px;
+      width: 34px;
+      height: 46px;
+      filter: drop-shadow(0 0 12px rgba(246, 220, 157, 0.65)) drop-shadow(0 8px 14px rgba(0,0,0,0.85));
+    }
+    .chosen-hub {
+      width: 84px;
+      height: 84px;
+      border: 2px solid rgba(246, 220, 157, 0.86);
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.28), transparent 46%),
+        radial-gradient(circle at 70% 80%, rgba(236, 72, 153, 0.22), transparent 55%),
+        linear-gradient(155deg, #1E1B2E 0%, #09090F 100%);
+      box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.88),
+        0 0 0 5px rgba(9, 9, 15, 0.9),
+        0 0 0 6px rgba(246, 220, 157, 0.26),
+        0 0 32px rgba(245, 158, 11, 0.32);
+    }
+
+    /* STATKI: FLEET ICONS + DIFFICULTY + 0-5 SHOT WHEEL */
+    .bs-fleet-icons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 8px;
+      padding: 7px 8px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      justify-content: center;
+    }
+    .bs-ship-ico {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 3px 6px;
+      border-radius: 7px;
+      background: rgba(139, 92, 246, 0.16);
+      border: 1px solid rgba(139, 92, 246, 0.42);
+      transition: all 0.25s ease;
+    }
+    .bs-ship-ico .seg {
+      width: 7px;
+      height: 7px;
+      border-radius: 2px;
+      background: linear-gradient(135deg, #38BDF8, #8B5CF6);
+      box-shadow: 0 0 6px rgba(56, 189, 248, 0.45);
+    }
+    .bs-ship-ico.sunk {
+      background: rgba(239, 68, 68, 0.12);
+      border-color: rgba(239, 68, 68, 0.38);
+      opacity: 0.46;
+      text-decoration: line-through;
+    }
+    .bs-ship-ico.sunk .seg {
+      background: #EF4444;
+      box-shadow: none;
+    }
+    .bs-wheel-wrap {
+      position: relative;
+      width: min(260px, 72vw);
+      height: min(260px, 72vw);
+      margin: 14px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .bs-wheel-canvas {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      box-shadow: 0 18px 44px rgba(0,0,0,0.75), 0 0 0 2px rgba(246, 220, 157, 0.38);
+    }
+    .bs-wheel-ptr {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 28px;
+      height: 34px;
+      z-index: 4;
+      filter: drop-shadow(0 4px 10px rgba(0,0,0,0.85));
+    }
+    .bs-wheel-hub {
+      position: absolute;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 2px solid #F6DC9D;
+      background: linear-gradient(145deg, #231F36, #0B0B11);
+      color: #FFF4D6;
+      font-family: var(--font-mono);
+      font-weight: 800;
+      font-size: 0.66rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 22px rgba(245, 158, 11, 0.45);
+      z-index: 5;
+    }
+    .bs-wheel-hub:disabled { opacity: 0.55; cursor: not-allowed; }
+
+    /* TRAMWAJ: CLICKABLE MANUAL CARD BUTTONS IN HAND */
+    .tr-hand-card-btn {
+      background: transparent;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: transform 0.16s ease, filter 0.18s ease;
+      position: relative;
+    }
+    .tr-hand-card-btn:hover:not(:disabled) { transform: translateY(-6px) scale(1.05); }
+    .tr-hand-card-btn:active:not(:disabled) { transform: translateY(-2px) scale(0.96); }
+    .tr-hand-card-btn.can-tap .playing-card {
+      box-shadow: 0 0 0 2.5px #10B981, 0 0 22px rgba(16, 185, 129, 0.65);
+    }
+    .tr-hand-card-btn.wrong-shake {
+      animation: cardShake 0.3s ease;
+    }
+
   </style>
 </head>
 <body>
@@ -2766,7 +3047,7 @@
     <div class="header-inner">
       <a href="#" class="brand" onclick="switchTab('game'); return false;">
         <span class="brand-num">339</span>
-        <span class="brand-word">.club</span>
+        <span class="brand-word">club</span>
       </a>
       <div class="header-actions">
         <div class="status-chip" id="headerStatusChip">
@@ -3004,28 +3285,35 @@
         </div>
 
         <div id="chosenStage">
+          <div class="text-center">
+            <div class="chosen-live-ticker" id="chosenLiveTicker">
+              <span class="chosen-live-dot"></span>
+              <span id="chosenLiveTickerName">GOTOWY DO LOSOWANIA</span>
+            </div>
+          </div>
           <div class="chronograph-wrap">
             <div class="chosen-halo" id="chosenHalo"></div>
             <div class="chosen-shockwave" id="chosenShock1"></div>
             <div class="chosen-shockwave second" id="chosenShock2"></div>
 
-            <!-- Sculpted Champagne-Gold Chronograph Needle -->
-            <svg class="chosen-pointer" id="chosenPointer" viewBox="0 0 40 50" fill="none">
+            <!-- Luxury Diamond Prism Pointer -->
+            <svg class="chosen-pointer" id="chosenPointer" viewBox="0 0 36 48" fill="none">
               <defs>
-                <linearGradient id="chGold" x1="20" y1="0" x2="20" y2="50" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#FFF5D6"/>
-                  <stop offset="45%" stop-color="#E8C77B"/>
-                  <stop offset="100%" stop-color="#A16A1C"/>
+                <linearGradient id="chPrismL" x1="18" y1="2" x2="6" y2="46" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFFBEB"/>
+                  <stop offset="55%" stop-color="#F6DC9D"/>
+                  <stop offset="100%" stop-color="#B45309"/>
                 </linearGradient>
-                <linearGradient id="chRuby" x1="20" y1="26" x2="20" y2="48" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#FB7185"/>
-                  <stop offset="100%" stop-color="#9F1239"/>
+                <linearGradient id="chPrismR" x1="18" y1="2" x2="30" y2="46" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#E8C77B"/>
+                  <stop offset="60%" stop-color="#EC4899"/>
+                  <stop offset="100%" stop-color="#7C3AED"/>
                 </linearGradient>
               </defs>
-              <path d="M20 48L4 12C2.2 7.5 5.4 2 10.4 2H29.6C34.6 2 37.8 7.5 36 12L20 48Z" fill="url(#chGold)" stroke="#FFF8E7" stroke-width="1.4"/>
-              <path d="M20 43L10 15H30L20 43Z" fill="#121017"/>
-              <path d="M20 39L14.5 18H25.5L20 39Z" fill="url(#chRuby)"/>
-              <circle cx="20" cy="9" r="3.8" fill="#0B0B0F" stroke="#FFF4D6" stroke-width="1.2"/>
+              <polygon points="18,46 4,14 18,2" fill="url(#chPrismL)"/>
+              <polygon points="18,46 32,14 18,2" fill="url(#chPrismR)"/>
+              <polygon points="18,37 11,15 18,8 25,15" fill="#0B0B11" opacity="0.88"/>
+              <circle cx="18" cy="15" r="3.2" fill="#FFF7E0"/>
             </svg>
 
             <canvas id="chosenCanvas" class="chosen-canvas"></canvas>
@@ -3896,6 +4184,14 @@
               <div class="pr-choice-desc">Rozstaw flotę i strzelaj z telefonu</div>
             </button>
           </div>
+          <div class="row-between mb-8 mt-8" style="flex-wrap:wrap;">
+            <span class="text-dim" style="font-size:0.78rem; font-weight:700;">Poziom trudności bota (Demo):</span>
+            <div class="row" id="bsDiffPicker" style="gap:5px;">
+              <button type="button" class="chip-btn" data-diff="easy">🟢 Łatwy</button>
+              <button type="button" class="chip-btn gold" data-diff="medium">🟡 Średni</button>
+              <button type="button" class="chip-btn" data-diff="hard">🔴 Trudny</button>
+            </div>
+          </div>
           <button type="button" class="btn btn-gold btn-block" id="bsDemoModeBtn">🤖 Tryb Demo (Ty vs Bot na jednym ekranie)</button>
         </div>
       </div>
@@ -3955,6 +4251,7 @@
                   <span class="pill emerald" id="bsHostShipsLeft1">🚢 10/10</span>
                 </div>
                 <div class="bs-grid" id="bsHostGrid1"></div>
+                <div class="bs-fleet-icons" id="bsHostFleet1"></div>
               </div>
               <div class="bs-board-card" id="bsHostCard2">
                 <div class="row-between">
@@ -3962,16 +4259,24 @@
                   <span class="pill emerald" id="bsHostShipsLeft2">🚢 10/10</span>
                 </div>
                 <div class="bs-grid" id="bsHostGrid2"></div>
+                <div class="bs-fleet-icons" id="bsHostFleet2"></div>
               </div>
             </div>
             <p class="text-dim text-center mt-8" style="font-size:0.72rem;">🔒 Pozycje nieodkrytych statków są ukryte — widać wyłącznie trafienia (💥), pudła (•) i zatopienia (☠).</p>
           </div>
           <div id="bsHostGameOver" class="losers-tax-card hidden">
-            <div class="losers-tax-badge">⚓ BITWA ROZSTRZYGNIĘTA</div>
+            <div class="losers-tax-badge">⚓ BITWA ROZSTRZYGNIĘTA • KOŁO KARY 0–5</div>
             <div class="losers-tax-title" id="bsWinnerHeadline">Wygrywa —!</div>
-            <p style="font-size:1.02rem; font-weight:800; color:#FDE68A; margin:10px 0;" id="bsPenaltyHeadline">🥃 Przegrany pije karniaka!</p>
+            <p style="font-size:0.96rem; font-weight:800; color:#FDE68A; margin:8px 0;" id="bsPenaltyHeadline">🥃 Zakręć kołem fortuny (0–5 shotów) dla przegranego!</p>
+            <div class="bs-wheel-wrap">
+              <svg class="bs-wheel-ptr" viewBox="0 0 28 34" fill="none"><path d="M14 33L2 8C1 4 3.5 1 7.5 1H20.5C24.5 1 27 4 26 8L14 33Z" fill="#F6DC9D" stroke="#09090D" stroke-width="2"/></svg>
+              <canvas id="bsHostShotWheel" class="bs-wheel-canvas" width="520" height="520"></canvas>
+              <button type="button" class="bs-wheel-hub" id="bsHostWheelHubBtn">KRĘĆ</button>
+            </div>
+            <div style="font-family:var(--font-display); font-size:1.55rem; font-weight:800; color:#FFF4D6; margin-bottom:10px;" id="bsHostWheelResult">—</div>
             <div class="row" style="justify-content:center; flex-wrap:wrap;">
-              <button type="button" class="btn btn-gold" id="bsLaunchPenaltyTimerBtn">⏱ Odlicz 10s na karniaka</button>
+              <button type="button" class="btn btn-gold" id="bsSpinHostWheelBtn">🎰 Zakręć kołem (0–5 shotów)</button>
+              <button type="button" class="btn btn-emerald hidden" id="bsLaunchPenaltyTimerBtn">⏱ Odlicz 10s</button>
               <button type="button" class="btn btn-primary" id="bsRematchBtn">↻ Rewanż</button>
             </div>
           </div>
@@ -4003,15 +4308,30 @@
               <strong style="font-size:0.86rem;">🎯 Strzelaj w planszę przeciwnika</strong>
               <span class="pill danger" id="bsEnemyShipsLeftBadge">Wróg: 10/10</span>
             </div>
+            <div class="bs-fleet-icons mb-8" id="bsEnemyFleetIcons"></div>
             <div class="bs-grid" id="bsEnemyTargetGrid"></div>
             <div class="row-between mt-12 mb-8">
               <strong style="font-size:0.86rem;">⚓ Twoja flota (podgląd)</strong>
               <span class="pill emerald" id="bsMyShipsLeftBadge">Ty: 10/10</span>
             </div>
+            <div class="bs-fleet-icons mb-8" id="bsMyFleetIcons"></div>
             <div class="bs-grid" id="bsMyOwnGrid" style="max-width:230px;"></div>
             <div id="bsPlayerGameOver" class="losers-tax-card hidden mt-12">
+              <div class="losers-tax-badge">⚓ KOŁO KARY 0–5 SHOTÓW</div>
               <div class="losers-tax-title" id="bsPlayerOverTitle">—</div>
               <p style="font-weight:800; color:#FDE68A; margin:8px 0;" id="bsPlayerOverSub">—</p>
+              <div id="bsPlayerWheelSection">
+                <div class="bs-wheel-wrap">
+                  <svg class="bs-wheel-ptr" viewBox="0 0 28 34" fill="none"><path d="M14 33L2 8C1 4 3.5 1 7.5 1H20.5C24.5 1 27 4 26 8L14 33Z" fill="#F6DC9D" stroke="#09090D" stroke-width="2"/></svg>
+                  <canvas id="bsPlayerShotWheel" class="bs-wheel-canvas" width="520" height="520"></canvas>
+                  <button type="button" class="bs-wheel-hub" id="bsPlayerWheelHubBtn">KRĘĆ</button>
+                </div>
+                <div style="font-family:var(--font-display); font-size:1.5rem; font-weight:800; color:#FFF4D6; margin-bottom:10px;" id="bsPlayerWheelResult">—</div>
+                <div class="row mb-8" style="justify-content:center; flex-wrap:wrap;">
+                  <button type="button" class="btn btn-gold" id="bsSpinPlayerWheelBtn">🎰 Zakręć kołem (0–5 shotów)</button>
+                  <button type="button" class="btn btn-emerald hidden" id="bsPlayerPenaltyTimerBtn">⏱ Odlicz 10s</button>
+                </div>
+              </div>
               <button type="button" class="btn btn-primary btn-block hidden" id="bsDemoRematchBtn">↻ Zagraj ponownie</button>
             </div>
           </div>
@@ -5205,6 +5525,15 @@
       } else if (typeof EW !== "undefined" && EW.roomCode && EW.mode !== "home" && uiState.currentTab === "writer") {
         statusText.textContent = EW.isDemo ? "EW DEMO" : `EW ${EW.roomCode}`;
         dot.classList.toggle("amber", EW.isDemo);
+      } else if (typeof MW !== "undefined" && MW.roomCode && MW.mode !== "home" && uiState.currentTab === "wanted") {
+        statusText.textContent = MW.isDemo ? "MW DEMO" : `MW ${MW.roomCode}`;
+        dot.classList.toggle("amber", MW.isDemo);
+      } else if (typeof BS !== "undefined" && BS.roomCode && BS.mode !== "home" && uiState.currentTab === "ships") {
+        statusText.textContent = BS.role === "demo" ? "BOT" : `BS ${BS.roomCode}`;
+        dot.classList.toggle("amber", BS.role === "demo");
+      } else if (typeof TR !== "undefined" && TR.roomCode && TR.mode !== "home" && uiState.currentTab === "tram") {
+        statusText.textContent = TR.isDemo ? "TR DEMO" : `TR ${TR.roomCode}`;
+        dot.classList.toggle("amber", TR.isDemo);
       } else {
         statusText.textContent = `${active}/${total} ${L("graczy", "players")}`;
         dot.classList.remove("amber");
@@ -6388,60 +6717,90 @@
 
       const cx = size / 2;
       const cy = size / 2;
-      const outerR = size * 0.49;
-      const bezelW = size * 0.055;
-      const r = outerR - bezelW;
+      const outerR = size * 0.492;
+      const ringW = size * 0.048;
+      const r = outerR - ringW;
       const arc = (Math.PI * 2) / n;
+      const twoPi = Math.PI * 2;
+
+      // Determine slice currently directly under the top prism pointer
+      const pointerNorm = ((-CHOSEN.rotation % twoPi) + twoPi) % twoPi;
+      const underPointerIdx = Math.floor(pointerNorm / arc) % n;
+      const underPlayer = displayPlayers[underPointerIdx];
+      const tickerEl = document.getElementById("chosenLiveTicker");
+      const tickerName = document.getElementById("chosenLiveTickerName");
+      if (tickerEl && tickerName) {
+        if (CHOSEN.isSpinning && underPlayer) {
+          tickerEl.classList.add("hot");
+          tickerName.textContent = `▶ ${underPlayer.name}`;
+        } else if (CHOSEN.winnerPlayer) {
+          tickerEl.classList.remove("hot");
+          tickerName.textContent = `★ ${CHOSEN.winnerPlayer.name}`;
+        } else {
+          tickerEl.classList.remove("hot");
+          tickerName.textContent = L("GOTOWY DO LOSOWANIA", "READY TO SPIN");
+        }
+      }
 
       ctx.clearRect(0, 0, size, size);
 
-      // 1) Outer machined titanium/obsidian bezel
-      const bezelGrad = ctx.createLinearGradient(0, 0, size, size);
-      bezelGrad.addColorStop(0, "#3D372F");
-      bezelGrad.addColorStop(0.25, "#19181F");
-      bezelGrad.addColorStop(0.55, "#4E412D");
-      bezelGrad.addColorStop(0.85, "#111117");
-      bezelGrad.addColorStop(1, "#2C2620");
+      // 1) Deep obsidian architectural chassis
       ctx.beginPath();
-      ctx.arc(cx, cy, outerR, 0, Math.PI * 2);
-      ctx.fillStyle = bezelGrad;
+      ctx.arc(cx, cy, outerR, 0, twoPi);
+      const chassisGrad = ctx.createRadialGradient(cx, cy, r * 0.85, cx, cy, outerR);
+      chassisGrad.addColorStop(0, "#0C0B14");
+      chassisGrad.addColorStop(0.65, "#191728");
+      chassisGrad.addColorStop(1, "#09090F");
+      ctx.fillStyle = chassisGrad;
       ctx.fill();
 
-      // Inner champagne-gold trim ring
-      ctx.beginPath();
-      ctx.arc(cx, cy, r + size * 0.008, 0, Math.PI * 2);
-      ctx.lineWidth = Math.max(1.5, size * 0.004);
-      ctx.strokeStyle = "rgba(232, 199, 123, 0.72)";
-      ctx.stroke();
-
-      // 2) Chasing LED / Champagne Gold rivets on bezel (24 bulbs)
-      const bulbCount = 24;
-      for (let i = 0; i < bulbCount; i++) {
-        const ang = (i / bulbCount) * Math.PI * 2 - Math.PI / 2;
-        const bx = cx + Math.cos(ang) * (outerR - bezelW * 0.5);
-        const by = cy + Math.sin(ang) * (outerR - bezelW * 0.5);
-        let glow = 0.22;
-        if (CHOSEN.winFlashTimer > 0) {
-          glow = (Math.floor(CHOSEN.winFlashTimer * 10) + i) % 2 === 0 ? 1.0 : 0.25;
-        } else if (CHOSEN.isSpinning) {
-          const wave = Math.sin(CHOSEN.ledPhase * 6 - i * 0.65);
-          glow = 0.25 + Math.max(0, wave) * 0.75;
-        } else {
-          const wave = Math.sin(CHOSEN.ledPhase - i * 0.52);
-          glow = 0.18 + Math.max(0, wave) * 0.55;
-        }
+      // 2) Kinetic orbital light arc sweeping around the rim (modern luxury watch / turntable ring)
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(CHOSEN.ledPhase * (CHOSEN.isSpinning ? 1.8 : 0.45));
+      for (let k = 0; k < 2; k++) {
+        const startArc = k * Math.PI;
+        const arcGrad = ctx.createLinearGradient(
+          Math.cos(startArc) * outerR, Math.sin(startArc) * outerR,
+          Math.cos(startArc + 1.2) * outerR, Math.sin(startArc + 1.2) * outerR
+        );
+        arcGrad.addColorStop(0, "rgba(246, 220, 157, 0)");
+        arcGrad.addColorStop(0.5, k === 0 ? "rgba(246, 220, 157, 0.92)" : "rgba(236, 72, 153, 0.85)");
+        arcGrad.addColorStop(1, "rgba(139, 92, 246, 0)");
         ctx.beginPath();
-        ctx.arc(bx, by, size * 0.0105, 0, Math.PI * 2);
-        ctx.fillStyle = CHOSEN.winFlashTimer > 0
-          ? `rgba(255, 224, 130, ${glow})`
-          : (i % 3 === 0 ? `rgba(249, 168, 212, ${glow * 0.9})` : `rgba(232, 199, 123, ${glow})`);
-        ctx.shadowColor = glow > 0.65 ? (i % 3 === 0 ? "#EC4899" : "#F59E0B") : "transparent";
-        ctx.shadowBlur = glow > 0.65 ? size * 0.02 : 0;
-        ctx.fill();
-        ctx.shadowBlur = 0;
+        ctx.arc(0, 0, outerR - ringW * 0.48, startArc, startArc + 1.35);
+        ctx.lineWidth = Math.max(2.5, size * 0.0085);
+        ctx.lineCap = "round";
+        ctx.strokeStyle = arcGrad;
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      // 12 minimalist diamond bezel markers (NO carnival bulbs)
+      for (let m = 0; m < 12; m++) {
+        const ang = (m / 12) * twoPi - Math.PI / 2;
+        const mx = cx + Math.cos(ang) * (outerR - ringW * 0.48);
+        const my = cy + Math.sin(ang) * (outerR - ringW * 0.48);
+        const isTop = m === 0;
+        ctx.save();
+        ctx.translate(mx, my);
+        ctx.rotate(ang + Math.PI / 4);
+        const d = isTop ? size * 0.011 : size * 0.0065;
+        ctx.fillStyle = isTop ? "#FFF7E0" : (m % 3 === 0 ? "rgba(246,220,157,0.85)" : "rgba(255,255,255,0.28)");
+        ctx.fillRect(-d, -d, d * 2, d * 2);
+        ctx.restore();
       }
 
-      // 3) Rotating Dial
+      // 3) Rotating Faceted Prism Dial
+      const PRISM_PALETTE = [
+        ["#141122", "#2D1B4E", "#8B5CF6"],
+        ["#1C0F1C", "#4A1538", "#EC4899"],
+        ["#0F1724", "#1B3352", "#38BDF8"],
+        ["#1D160E", "#463116", "#F59E0B"],
+        ["#0F1C1A", "#163C34", "#10B981"],
+        ["#191224", "#3B1A54", "#C084FC"]
+      ];
+
       ctx.save();
       ctx.translate(cx, cy);
       ctx.rotate(CHOSEN.rotation);
@@ -6449,61 +6808,67 @@
       displayPlayers.forEach((p, i) => {
         const start = i * arc - Math.PI / 2;
         const end = start + arc;
-        const [c1, c2] = CHOSEN_JEWEL_PALETTE[i % CHOSEN_JEWEL_PALETTE.length];
-
-        const segGrad = ctx.createRadialGradient(0, 0, r * 0.16, 0, 0, r);
-        segGrad.addColorStop(0, c1);
-        segGrad.addColorStop(0.75, c2);
-        segGrad.addColorStop(1, c1);
-
+        const mid = start + arc / 2;
+        const [cInner, cOuter, accent] = PRISM_PALETTE[i % PRISM_PALETTE.length];
+        const isActiveNow = CHOSEN.isSpinning && i === underPointerIdx;
         const isWinnerSlice = !CHOSEN.isSpinning && CHOSEN.winnerPlayer && CHOSEN.winnerPlayer.id === p.id;
+
         ctx.save();
         if (!CHOSEN.isSpinning && CHOSEN.winnerPlayer && !isWinnerSlice) {
-          ctx.globalAlpha = 0.42;
+          ctx.globalAlpha = 0.36;
         }
+
+        // Main radial prism fill
+        const grad = ctx.createRadialGradient(0, 0, r * 0.18, 0, 0, r);
+        grad.addColorStop(0, cInner);
+        grad.addColorStop(0.72, isActiveNow || isWinnerSlice ? accent : cOuter);
+        grad.addColorStop(1, cInner);
+
         ctx.beginPath();
         ctx.moveTo(0, 0);
         ctx.arc(0, 0, r, start, end);
         ctx.closePath();
-        ctx.fillStyle = segGrad;
+        ctx.fillStyle = grad;
         ctx.fill();
 
-        // Thin gold radial divider
+        // Outer neon edge accent band on each slice
         ctx.beginPath();
-        ctx.moveTo(0, 0);
+        ctx.arc(0, 0, r - size * 0.012, start + 0.018, end - 0.018);
+        ctx.lineWidth = Math.max(3, size * 0.011);
+        ctx.strokeStyle = (isActiveNow || isWinnerSlice) ? "#FFF7E0" : accent;
+        ctx.globalAlpha = (isActiveNow || isWinnerSlice) ? 0.98 : 0.45;
+        ctx.stroke();
+        ctx.globalAlpha = (!CHOSEN.isSpinning && CHOSEN.winnerPlayer && !isWinnerSlice) ? 0.36 : 1;
+
+        // Sharp metallic glass divider
+        ctx.beginPath();
+        ctx.moveTo(Math.cos(start) * (r * 0.25), Math.sin(start) * (r * 0.25));
         ctx.lineTo(Math.cos(start) * r, Math.sin(start) * r);
         ctx.lineWidth = Math.max(1.2, size * 0.003);
-        ctx.strokeStyle = "rgba(232, 199, 123, 0.42)";
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.16)";
         ctx.stroke();
 
-        // Brass peg at segment border
-        ctx.beginPath();
-        ctx.arc(Math.cos(start) * (r - size * 0.02), Math.sin(start) * (r - size * 0.02), size * 0.009, 0, Math.PI * 2);
-        ctx.fillStyle = "#E8C77B";
-        ctx.fill();
-
-        // Engraved player name
-        const mid = start + arc / 2;
+        // Crisp player typography + shot badge
         ctx.save();
         ctx.rotate(mid);
         ctx.textAlign = "right";
         ctx.textBaseline = "middle";
-        const fontPx = Math.round(size * (n > 10 ? 0.036 : n > 7 ? 0.044 : 0.05));
+        const fontPx = Math.round(size * (n > 10 ? 0.036 : n > 7 ? 0.044 : 0.052));
         ctx.font = `800 ${fontPx}px "Plus Jakarta Sans", sans-serif`;
-        ctx.fillStyle = "#FFF9EC";
-        ctx.shadowColor = "rgba(0, 0, 0, 0.8)";
-        ctx.shadowBlur = size * 0.015;
+        ctx.fillStyle = (isActiveNow || isWinnerSlice) ? "#FFFFFF" : "#F1EFFA";
+        ctx.shadowColor = "rgba(0, 0, 0, 0.92)";
+        ctx.shadowBlur = size * 0.018;
         const txt = p.name.length > 13 ? p.name.slice(0, 12) + "…" : p.name;
-        ctx.fillText(txt, r - size * 0.068, 0);
+        ctx.fillText(txt, r - size * 0.055, 0);
 
-        // Subtle shot tally dots/label near inner ring
         const sc = getShotCount(p.id);
         if (sc > 0 && n <= 12) {
-          ctx.font = `700 ${Math.round(size * 0.024)}px "JetBrains Mono", monospace`;
-          ctx.fillStyle = "rgba(232, 199, 123, 0.85)";
-          ctx.fillText(`×${sc}`, r * 0.42, 0);
+          ctx.font = `700 ${Math.round(size * 0.025)}px "JetBrains Mono", monospace`;
+          ctx.fillStyle = "#F6DC9D";
+          ctx.fillText(`🥃${sc}`, r * 0.44, 0);
         }
         ctx.restore();
+
         if (isWinnerSlice) {
           ctx.beginPath();
           ctx.moveTo(0, 0);
@@ -6511,44 +6876,40 @@
           ctx.closePath();
           ctx.lineWidth = Math.max(3, size * 0.008);
           ctx.strokeStyle = "#FFF4D6";
-          ctx.shadowColor = "rgba(232, 199, 123, 0.9)";
-          ctx.shadowBlur = size * 0.025;
+          ctx.shadowColor = "rgba(246, 220, 157, 0.95)";
+          ctx.shadowBlur = size * 0.03;
           ctx.stroke();
           ctx.shadowBlur = 0;
         }
         ctx.restore();
       });
 
-      // 60 Engraved Chronograph Degree Ticks around inner rim
-      for (let t = 0; t < 60; t++) {
-        const ang = (t / 60) * Math.PI * 2;
-        const major = t % 5 === 0;
-        const len = major ? size * 0.026 : size * 0.013;
-        ctx.beginPath();
-        ctx.moveTo(Math.cos(ang) * (r - size * 0.002), Math.sin(ang) * (r - size * 0.002));
-        ctx.lineTo(Math.cos(ang) * (r - len), Math.sin(ang) * (r - len));
-        ctx.lineWidth = major ? Math.max(1.5, size * 0.0032) : Math.max(0.8, size * 0.0018);
-        ctx.strokeStyle = major ? "rgba(232, 199, 123, 0.65)" : "rgba(255, 255, 255, 0.18)";
-        ctx.stroke();
-      }
-
-      // Inner dark ring behind hub
+      // Inner crystal-ring around hub
       ctx.beginPath();
-      ctx.arc(0, 0, r * 0.27, 0, Math.PI * 2);
-      ctx.strokeStyle = "rgba(232, 199, 123, 0.26)";
-      ctx.lineWidth = Math.max(1.2, size * 0.0025);
+      ctx.arc(0, 0, r * 0.285, 0, twoPi);
+      ctx.fillStyle = "rgba(9, 9, 15, 0.92)";
+      ctx.fill();
+      ctx.lineWidth = Math.max(1.5, size * 0.004);
+      ctx.strokeStyle = "rgba(246, 220, 157, 0.52)";
       ctx.stroke();
 
       ctx.restore();
 
-      // 4) Static subtle glass specular sweep from top-left
-      const gloss = ctx.createRadialGradient(cx - r * 0.32, cy - r * 0.36, r * 0.04, cx, cy, r);
-      gloss.addColorStop(0, "rgba(255, 255, 255, 0.11)");
-      gloss.addColorStop(0.45, "rgba(255, 255, 255, 0.025)");
-      gloss.addColorStop(1, "rgba(0, 0, 0, 0.24)");
+      // 4) Fine outer glass rim & luxury diagonal light sheen
       ctx.beginPath();
-      ctx.arc(cx, cy, r, 0, Math.PI * 2);
-      ctx.fillStyle = gloss;
+      ctx.arc(cx, cy, r, 0, twoPi);
+      ctx.lineWidth = Math.max(1.5, size * 0.0035);
+      ctx.strokeStyle = "rgba(246, 220, 157, 0.55)";
+      ctx.stroke();
+
+      const sheen = ctx.createLinearGradient(cx - r, cy - r, cx + r * 0.6, cy + r * 0.6);
+      sheen.addColorStop(0, "rgba(255, 255, 255, 0.11)");
+      sheen.addColorStop(0.35, "rgba(255, 255, 255, 0.02)");
+      sheen.addColorStop(0.65, "rgba(0, 0, 0, 0)");
+      sheen.addColorStop(1, "rgba(0, 0, 0, 0.34)");
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, twoPi);
+      ctx.fillStyle = sheen;
       ctx.fill();
     }
 
@@ -7624,8 +7985,21 @@
         RELAY_BROKERS.forEach(b => connectSingleBroker(b));
       }
 
+      const sendToActive = (payload) => {
+        if (lockedBrokerId) {
+          const entry = openClients.get(lockedBrokerId);
+          if (entry && entry.conn.open) { entry.conn.send(payload); return true; }
+        }
+        let sent = false;
+        openClients.forEach(({ conn }) => { if (conn.open) { conn.send(payload); sent = true; } });
+        return sent;
+      };
       return {
+        send: sendToActive,
         sendAll: (payload) => {
+          openClients.forEach(({ conn }) => { if (conn.open) conn.send(payload); });
+        },
+        broadcastAllOpen: (payload) => {
           openClients.forEach(({ conn }) => { if (conn.open) conn.send(payload); });
         },
         lockBroker: (brokerId) => {
@@ -7666,11 +8040,19 @@
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "visible") {
         if ((typeof PR !== "undefined" && PR.role === "host" && !PR.isDemo && PR.roomCode) ||
-            (typeof EW !== "undefined" && EW.role === "host" && !EW.isDemo && EW.roomCode)) {
+            (typeof EW !== "undefined" && EW.role === "host" && !EW.isDemo && EW.roomCode) ||
+            (typeof MW !== "undefined" && MW.role === "host" && !MW.isDemo && MW.roomCode) ||
+            (typeof BS !== "undefined" && BS.role === "host" && BS.roomCode) ||
+            (typeof TR !== "undefined" && TR.role === "host" && !TR.isDemo && TR.roomCode)) {
           acquireScreenWakeLock();
         }
-        if (typeof PR !== "undefined" && PR.relay && PR.relay.ensureConnected) PR.relay.ensureConnected();
-        if (typeof EW !== "undefined" && EW.relay && EW.relay.ensureConnected) EW.relay.ensureConnected();
+        [typeof PR !== "undefined" ? PR : null,
+         typeof EW !== "undefined" ? EW : null,
+         typeof MW !== "undefined" ? MW : null,
+         typeof BS !== "undefined" ? BS : null,
+         typeof TR !== "undefined" ? TR : null].forEach(m => {
+          if (m && m.relay && m.relay.ensureConnected) m.relay.ensureConnected();
+        });
       }
     });
 
@@ -7865,6 +8247,7 @@
       demoBotTimeouts: []
     };
 
+    function randomRoomCode() { return genRoomCode(); }
     function genRoomCode() {
       let s = "";
       for (let i = 0; i < 4; i++) s += PR_ALPHABET[Math.floor(Math.random() * PR_ALPHABET.length)];
@@ -10708,7 +11091,7 @@
       const myToken = MW.sessionToken;
       MW.role = "host";
       MW.mode = "lobby";
-      MW.roomCode = randomRoomCode();
+      MW.roomCode = genRoomCode();
       MW.roster = buildMwRosterFromPlayers();
       document.getElementById("mwRoomCodeDisplay").textContent = MW.roomCode;
       document.getElementById("mwQrContainer").innerHTML = `<div style="width:210px;height:210px;display:flex;align-items:center;justify-content:center;color:#0B0B0F;font-size:0.82rem;font-weight:700;text-align:center;padding:14px;">${L("Otwieranie pokoju…", "Opening room…")}</div>`;
@@ -11427,11 +11810,16 @@
       enemyShots: null,    // shots I fired at enemy (0=unknown,1=miss,2=hit,3=sunk)
       enemyShipsLeft: 10,
       myShipsLeft: 10,
-      // Demo bot state
+      // Demo bot state & Shot Wheel 0-5
+      botDifficulty: "medium", // easy | medium | hard
       botBoard: null,
       botShips: [],
       botShotsAtMe: null,
-      botTargetQueue: []
+      botTargetQueue: [],
+      botHitChain: [],
+      wheelRot: 0,
+      wheelSpinning: false,
+      rolledShots: null
     };
 
     function bsEmptyGrid() {
@@ -11498,6 +11886,143 @@
           }
         }
       });
+    }
+
+    function renderBsFleetIconsHtml(ships) {
+      if (!ships || !ships.length) return "";
+      const ordered = [...ships].sort((a, b) => b.len - a.len);
+      return ordered.map(sh => {
+        const segs = Array(sh.len).fill('<span class="seg"></span>').join("");
+        return `<span class="bs-ship-ico ${sh.sunk ? "sunk" : ""}" title="${sh.len}-masztowiec">${segs}</span>`;
+      }).join("");
+    }
+
+    const BS_WHEEL_SLICES = [
+      { n: 0, label: "0", c1: "#065F46", c2: "#10B981" },
+      { n: 1, label: "1", c1: "#312E81", c2: "#6366F1" },
+      { n: 2, label: "2", c1: "#581C87", c2: "#A855F7" },
+      { n: 3, label: "3", c1: "#831843", c2: "#EC4899" },
+      { n: 4, label: "4", c1: "#92400E", c2: "#F59E0B" },
+      { n: 5, label: "5", c1: "#7F1D1D", c2: "#EF4444" }
+    ];
+
+    function drawBsShotWheel(canvasId) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const size = canvas.width;
+      const cx = size / 2, cy = size / 2, r = size * 0.46;
+      const n = BS_WHEEL_SLICES.length;
+      const arc = (Math.PI * 2) / n;
+      ctx.clearRect(0, 0, size, size);
+
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(BS.wheelRot);
+      BS_WHEEL_SLICES.forEach((sl, i) => {
+        const start = i * arc - Math.PI / 2;
+        const end = start + arc;
+        const mid = start + arc / 2;
+        const grad = ctx.createRadialGradient(0, 0, r * 0.15, 0, 0, r);
+        grad.addColorStop(0, sl.c1);
+        grad.addColorStop(1, sl.c2);
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.arc(0, 0, r, start, end);
+        ctx.closePath();
+        ctx.fillStyle = grad;
+        ctx.fill();
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = "rgba(9, 9, 15, 0.85)";
+        ctx.stroke();
+
+        ctx.save();
+        ctx.rotate(mid);
+        ctx.textAlign = "right";
+        ctx.textBaseline = "middle";
+        ctx.font = `800 ${Math.round(size * 0.105)}px "Plus Jakarta Sans", sans-serif`;
+        ctx.fillStyle = "#FFFFFF";
+        ctx.shadowColor = "rgba(0,0,0,0.75)";
+        ctx.shadowBlur = 10;
+        ctx.fillText(sl.label, r - size * 0.085, 0);
+        ctx.font = `700 ${Math.round(size * 0.036)}px "JetBrains Mono", monospace`;
+        ctx.fillStyle = "rgba(255,255,255,0.82)";
+        ctx.fillText("🥃", r - size * 0.21, 0);
+        ctx.restore();
+      });
+      ctx.beginPath();
+      ctx.arc(0, 0, r, 0, Math.PI * 2);
+      ctx.lineWidth = 7;
+      ctx.strokeStyle = "rgba(246, 220, 157, 0.65)";
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function spinBsShotWheel(mode) {
+      if (BS.wheelSpinning) return;
+      BS.wheelSpinning = true;
+      const isHost = mode === "host";
+      const canvasId = isHost ? "bsHostShotWheel" : "bsPlayerShotWheel";
+      const resEl = document.getElementById(isHost ? "bsHostWheelResult" : "bsPlayerWheelResult");
+      const spinBtn = document.getElementById(isHost ? "bsSpinHostWheelBtn" : "bsSpinPlayerWheelBtn");
+      const hubBtn = document.getElementById(isHost ? "bsHostWheelHubBtn" : "bsPlayerWheelHubBtn");
+      const timerBtn = document.getElementById(isHost ? "bsLaunchPenaltyTimerBtn" : "bsPlayerPenaltyTimerBtn");
+      if (spinBtn) spinBtn.disabled = true;
+      if (hubBtn) hubBtn.disabled = true;
+      if (timerBtn) timerBtn.classList.add("hidden");
+      if (resEl) resEl.textContent = L("Losowanie…", "Spinning…");
+
+      const n = BS_WHEEL_SLICES.length;
+      const arc = (Math.PI * 2) / n;
+      const winIdx = Math.floor(Math.random() * n); // 0..5 shots!
+      const jitter = (Math.random() - 0.5) * arc * 0.58;
+      const twoPi = Math.PI * 2;
+      const targetMod = -(winIdx * arc + arc / 2 + jitter);
+      const curMod = ((BS.wheelRot % twoPi) + twoPi) % twoPi;
+      const delta = ((targetMod - curMod) % twoPi + twoPi) % twoPi;
+      const totalDelta = (5 + Math.floor(Math.random() * 3)) * twoPi + delta;
+      const startRot = BS.wheelRot;
+      const dur = 3900;
+      const t0 = performance.now();
+      let lastSlice = Math.floor((((-startRot % twoPi) + twoPi) % twoPi) / arc);
+
+      function step(now) {
+        const t = Math.min(1, (now - t0) / dur);
+        const eased = 1 - Math.pow(1 - t, 4);
+        BS.wheelRot = startRot + totalDelta * eased;
+        drawBsShotWheel(canvasId);
+        const pNorm = ((-BS.wheelRot % twoPi) + twoPi) % twoPi;
+        const curS = Math.floor(pNorm / arc) % n;
+        if (curS !== lastSlice) { lastSlice = curS; SFX.tick(); }
+        if (t < 1) {
+          requestAnimationFrame(step);
+        } else {
+          BS.wheelSpinning = false;
+          const shots = BS_WHEEL_SLICES[winIdx].n;
+          BS.rolledShots = shots;
+          if (spinBtn) spinBtn.disabled = false;
+          if (hubBtn) hubBtn.disabled = false;
+          const loser = BS.loserName || L("Przegrany", "Loser");
+          if (shots === 0) {
+            if (resEl) resEl.textContent = L("🍀 FARCIARZ! 0 SHOTÓW!", "🍀 LUCKY! 0 SHOTS!");
+            SFX.shotsZero();
+            fireConfetti(48, ["#10B981", "#6EE7B7", "#FFF4D6"]);
+          } else {
+            if (resEl) resEl.textContent = `🥃 ${loser}: ${shots} ${shotWordForm(shots, true)}!`;
+            if (timerBtn) {
+              timerBtn.classList.remove("hidden");
+              timerBtn.textContent = `⏱ ${L("Odlicz 10s", "Start 10s")} (${shots} ${shotWordForm(shots)})`;
+            }
+            SFX.chosenWin();
+            LOSER_MUSIC.playRandom();
+            fireConfetti(54, ["#EF4444", "#F59E0B", "#EC4899", "#FFFFFF"]);
+          }
+          if (isHost && BS.relay) {
+            BS.relay.broadcast({ type: "BS_SHOTS_ROLLED", shots, loserName: loser });
+          }
+        }
+      }
+      requestAnimationFrame(step);
     }
 
     function showBsView(id) {
@@ -11582,6 +12107,8 @@
         // IMPORTANT: NEVER pass ownBoard to host grids -> ships stay 100% hidden until hit!
         renderBsGrid("bsHostGrid1", s1.shotsReceived, null, false);
         renderBsGrid("bsHostGrid2", s2.shotsReceived, null, false);
+        document.getElementById("bsHostFleet1").innerHTML = renderBsFleetIconsHtml(s1.ships);
+        document.getElementById("bsHostFleet2").innerHTML = renderBsFleetIconsHtml(s2.ships);
       }
       if (BS.phase === "over" && BS.winnerSeat) {
         const winN = BS.seats[BS.winnerSeat].name;
@@ -11589,11 +12116,12 @@
         BS.loserName = BS.seats[loseSeat].name;
         document.getElementById("bsWinnerHeadline").textContent = `🏆 ${winN}`;
         document.getElementById("bsPenaltyHeadline").textContent = L4(
-          `🥃 ${BS.loserName} przegrywa i pije karniaka!`,
-          `🥃 ${BS.loserName} loses and drinks a penalty shot!`,
-          `🥃 ${BS.loserName} perde e beve uno shottino di penalità!`,
-          `🥃 ¡${BS.loserName} pierde y bebe un chupito de castigo!`
+          `🥃 ${BS.loserName} przegrywa — zakręć kołem fortuny (0–5 shotów)!`,
+          `🥃 ${BS.loserName} loses — spin the penalty wheel (0–5 shots)!`,
+          `🥃 ${BS.loserName} perde — gira la ruota della penalità (0–5 shot)!`,
+          `🥃 ¡${BS.loserName} pierde — gira la ruleta de castigo (0–5 chupitos)!`
         );
+        drawBsShotWheel("bsHostShotWheel");
       }
     }
 
@@ -11604,7 +12132,7 @@
       BS.role = "host";
       BS.mode = "host";
       BS.phase = "lobby";
-      BS.roomCode = randomRoomCode();
+      BS.roomCode = genRoomCode();
       document.getElementById("bsRoomCodeDisplay").textContent = BS.roomCode;
       document.getElementById("bsQrContainer").innerHTML = `<div style="width:210px;height:210px;display:flex;align-items:center;justify-content:center;color:#0B0B0F;font-size:0.82rem;font-weight:700;">${L("Otwieranie pokoju…", "Opening room…")}</div>`;
       showBsView("bsViewHost");
@@ -11643,6 +12171,8 @@
           enemyShots: opp.shotsReceived,
           myShipsLeft: me.ships.filter(s => !s.sunk).length,
           enemyShipsLeft: opp.ships.filter(s => !s.sunk).length,
+          myFleetMeta: me.ships.map(s => ({ len: s.len, sunk: !!s.sunk })),
+          enemyFleetMeta: opp.ships.map(s => ({ len: s.len, sunk: !!s.sunk })),
           winnerSeat: BS.winnerSeat,
           winnerName: BS.winnerSeat ? BS.seats[BS.winnerSeat].name : "",
           loserName: BS.loserName
@@ -11859,6 +12389,12 @@
         showBsView("bsViewPlayer");
         initBsPlayerSetup();
         SFX.win();
+      } else if (data.type === "BS_SHOTS_ROLLED") {
+        const res = document.getElementById("bsPlayerWheelResult");
+        if (res) res.textContent = data.shots === 0
+          ? L("🍀 FARCIARZ! 0 SHOTÓW!", "🍀 LUCKY! 0 SHOTS!")
+          : `🥃 ${data.loserName}: ${data.shots} ${shotWordForm(data.shots, true)}!`;
+        SFX.chosenWin();
       } else if (data.type === "BS_STATE") {
         BS.phase = data.phase;
         BS.turnSeat = data.turnSeat;
@@ -11866,6 +12402,9 @@
         BS.enemyShots = data.enemyShots;
         BS.myShipsLeft = data.myShipsLeft;
         BS.enemyShipsLeft = data.enemyShipsLeft;
+        BS.myFleetMeta = data.myFleetMeta || [];
+        BS.enemyFleetMeta = data.enemyFleetMeta || [];
+        BS.loserName = data.loserName || "";
         if (BS.phase === "battle" || BS.phase === "over") {
           document.getElementById("bsSetupWrap").classList.add("hidden");
           document.getElementById("bsPlayerBattleWrap").classList.remove("hidden");
@@ -11895,8 +12434,20 @@
       }
       document.getElementById("bsEnemyShipsLeftBadge").textContent = `${L("Wróg", "Enemy")}: ${BS.enemyShipsLeft}/10`;
       document.getElementById("bsMyShipsLeftBadge").textContent = `${L("Ty", "You")}: ${BS.myShipsLeft}/10`;
+      const enemyFleet = BS.role === "demo" ? BS.botShips : (BS.enemyFleetMeta || []);
+      const myFleet = BS.role === "demo" ? BS.setupShips : (BS.myFleetMeta || []);
+      document.getElementById("bsEnemyFleetIcons").innerHTML = renderBsFleetIconsHtml(enemyFleet);
+      document.getElementById("bsMyFleetIcons").innerHTML = renderBsFleetIconsHtml(myFleet);
       renderBsGrid("bsEnemyTargetGrid", BS.enemyShots, null, myTurn, "onBsPlayerFire");
       renderBsGrid("bsMyOwnGrid", BS.myOwnShots, BS.setupBoard, false);
+      if (BS.phase === "over") {
+        BS.loserName = loserName || BS.loserName;
+        const wheelSec = document.getElementById("bsPlayerWheelSection");
+        if (wheelSec) {
+          wheelSec.classList.toggle("hidden", BS.role !== "demo");
+          if (BS.role === "demo") drawBsShotWheel("bsPlayerShotWheel");
+        }
+      }
     }
 
     function onBsPlayerFire(r, c) {
@@ -11924,7 +12475,9 @@
       BS.botShotsAtMe = bsEmptyGrid();
       BS.enemyShots = bsEmptyGrid();
       BS.myOwnShots = bsEmptyGrid();
-      document.getElementById("bsPlayerHeader").textContent = "⚓ Statki Demo (Ty vs Bot)";
+      BS.botHitChain = []; BS.rolledShots = null;
+      const dLbl = BS.botDifficulty === "easy" ? L("Łatwy", "Easy") : BS.botDifficulty === "hard" ? L("Trudny", "Hard") : L("Średni", "Medium");
+      document.getElementById("bsPlayerHeader").textContent = `⚓ Statki Demo (${dLbl})`;
       showBsView("bsViewPlayer");
       initBsPlayerSetup();
       // Auto-place for instant convenience (user can clear or edit)
@@ -11967,21 +12520,60 @@
 
     function bsDemoBotTurn() {
       if (BS.phase !== "battle" || BS.turnSeat !== 2) return;
+      const diff = BS.botDifficulty || "medium";
       let target = null;
-      while (BS.botTargetQueue.length > 0 && !target) {
-        const cand = BS.botTargetQueue.shift();
-        if (BS.myOwnShots[cand[0]][cand[1]] === 0) target = cand;
+
+      // Easy: 70% ignores target queue and shoots purely randomly
+      if (diff !== "easy" || Math.random() < 0.3) {
+        // Hard: if we have 2+ hits on current unsunk ship, lock along its row or column!
+        if (diff === "hard" && BS.botHitChain.length >= 2) {
+          const sameRow = BS.botHitChain.every(([hr]) => hr === BS.botHitChain[0][0]);
+          const sameCol = BS.botHitChain.every(([, hc]) => hc === BS.botHitChain[0][1]);
+          const cands = [];
+          if (sameRow) {
+            const row = BS.botHitChain[0][0];
+            const cols = BS.botHitChain.map(x => x[1]).sort((a,b) => a-b);
+            cands.push([row, cols[0] - 1], [row, cols[cols.length - 1] + 1]);
+          } else if (sameCol) {
+            const col = BS.botHitChain[0][1];
+            const rows = BS.botHitChain.map(x => x[0]).sort((a,b) => a-b);
+            cands.push([rows[0] - 1, col], [rows[rows.length - 1] + 1, col]);
+          }
+          for (const [nr, nc] of cands) {
+            if (nr >= 0 && nr < 10 && nc >= 0 && nc < 10 && BS.myOwnShots[nr][nc] === 0) {
+              target = [nr, nc];
+              break;
+            }
+          }
+        }
+        while (!target && BS.botTargetQueue.length > 0) {
+          const cand = BS.botTargetQueue.shift();
+          if (BS.myOwnShots[cand[0]][cand[1]] === 0) target = cand;
+        }
       }
+
       if (!target) {
         const open = [];
-        for (let i = 0; i < 10; i++) for (let j = 0; j < 10; j++) if (BS.myOwnShots[i][j] === 0) open.push([i, j]);
+        const parityOpen = [];
+        const anyMultiLeft = BS.setupShips.some(s => !s.sunk && s.len >= 2);
+        for (let i = 0; i < 10; i++) {
+          for (let j = 0; j < 10; j++) {
+            if (BS.myOwnShots[i][j] === 0) {
+              open.push([i, j]);
+              if ((i + j) % 2 === 0) parityOpen.push([i, j]);
+            }
+          }
+        }
         if (!open.length) return;
-        target = open[Math.floor(Math.random() * open.length)];
+        const pool = (diff === "hard" && anyMultiLeft && parityOpen.length > 0) ? parityOpen : open;
+        target = pool[Math.floor(Math.random() * pool.length)];
       }
+
       const [r, c] = target;
       const sid = BS.setupBoard[r][c];
       if (sid > 0) {
         BS.myOwnShots[r][c] = 2;
+        BS.botHitChain.push([r, c]);
         [[r-1,c],[r+1,c],[r,c-1],[r,c+1]].forEach(([nr, nc]) => {
           if (nr >= 0 && nr < 10 && nc >= 0 && nc < 10 && BS.myOwnShots[nr][nc] === 0) BS.botTargetQueue.push([nr, nc]);
         });
@@ -11990,18 +12582,20 @@
           sh.sunk = true;
           bsMarkSunkHalo(BS.myOwnShots, sh);
           BS.botTargetQueue = [];
+          BS.botHitChain = [];
           SFX.refuse();
         } else { SFX.tick(); }
         BS.myShipsLeft = BS.setupShips.filter(s => !s.sunk).length;
         if (BS.myShipsLeft === 0) {
           BS.phase = "over";
           BS.winnerSeat = 2;
+          BS.loserName = BS.myName;
           LOSER_MUSIC.playRandom();
           renderBsPlayerBattle("Bot", 2, "Bot", BS.myName);
           return;
         }
         renderBsPlayerBattle("Bot");
-        setTimeout(bsDemoBotTurn, 600);
+        setTimeout(bsDemoBotTurn, 580);
       } else {
         BS.myOwnShots[r][c] = 1;
         BS.turnSeat = 1;
@@ -12071,8 +12665,23 @@
       [1, 2].forEach(s => { if (BS.seats[s].gid) BS.relay?.sendTo(BS.seats[s].gid, { type: "BS_JOIN_OK", seat: s, name: BS.seats[s].name }); });
     });
     document.getElementById("bsDemoRematchBtn").addEventListener("click", startBsDemoMode);
+    document.querySelectorAll("#bsDiffPicker .chip-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#bsDiffPicker .chip-btn").forEach(b => b.classList.remove("gold"));
+        btn.classList.add("gold");
+        BS.botDifficulty = btn.dataset.diff || "medium";
+        SFX.click();
+      });
+    });
+    document.getElementById("bsSpinHostWheelBtn").addEventListener("click", () => spinBsShotWheel("host"));
+    document.getElementById("bsHostWheelHubBtn").addEventListener("click", () => spinBsShotWheel("host"));
+    document.getElementById("bsSpinPlayerWheelBtn").addEventListener("click", () => spinBsShotWheel("player"));
+    document.getElementById("bsPlayerWheelHubBtn").addEventListener("click", () => spinBsShotWheel("player"));
     document.getElementById("bsLaunchPenaltyTimerBtn").addEventListener("click", () => {
-      openShotTimer({ id: "bs_loser", name: BS.loserName || L("Przegrany", "Loser") }, 10, "STATKI 1v1 • KARNIAK", 1);
+      openShotTimer({ id: "bs_loser", name: BS.loserName || L("Przegrany", "Loser") }, 10, "STATKI 1v1 • KARNIAK", BS.rolledShots || 1);
+    });
+    document.getElementById("bsPlayerPenaltyTimerBtn").addEventListener("click", () => {
+      openShotTimer({ id: "bs_loser", name: BS.loserName || L("Przegrany", "Loser") }, 10, "STATKI 1v1 • KARNIAK", BS.rolledShots || 1);
     });
 
     /* =========================================================================
@@ -12305,7 +12914,7 @@
       TR.role = "host";
       TR.mode = "host";
       TR.phase = "lobby";
-      TR.roomCode = randomRoomCode();
+      TR.roomCode = genRoomCode();
       document.getElementById("trRoomCodeDisplay").textContent = TR.roomCode;
       document.getElementById("trQrContainer").innerHTML = `<div style="width:210px;height:210px;display:flex;align-items:center;justify-content:center;color:#0B0B0F;font-size:0.82rem;font-weight:700;">${L("Otwieranie stołu…", "Opening table…")}</div>`;
       showTrView("trViewHost");
@@ -12426,8 +13035,13 @@
         if (action === "drop_card") {
           const slot = TR.pyramidSlots[TR.pyrCursor];
           if (!slot || !slot.revealed || slot.claimedBy || p.escaped) return;
-          const cardIdx = p.hand.findIndex(c => c.rank === slot.card.rank);
-          if (cardIdx < 0) return; // doesn't hold matching rank!
+          let cardIdx = -1;
+          if (payload && payload.cardId) {
+            cardIdx = p.hand.findIndex(c => c.id === payload.cardId && c.rank === slot.card.rank);
+          } else {
+            cardIdx = p.hand.findIndex(c => c.rank === slot.card.rank);
+          }
+          if (cardIdx < 0) return; // clicked card doesn't match pyramid rank!
           // FIRST TO TAP CLAIMS THE SLOT!
           slot.claimedBy = p.id;
           p.hand.splice(cardIdx, 1);
@@ -12564,22 +13178,7 @@
       renderTrHostView();
       trSyncAllGuests();
 
-      // In Demo mode, if a bot holds a match, let user have 2.2s advantage before bot tries to tap
-      if (TR.isDemo) {
-        const myCard = TR.players[0].hand.find(c => c.rank === slot.card.rank);
-        const matchingBot = TR.players.find(p => p.isBot && !p.escaped && p.hand.some(c => c.rank === slot.card.rank));
-        if (matchingBot) {
-          setTimeout(() => {
-            if (TR.phase === "pyramid" && TR.pyrCursor === nextIdx && !slot.claimedBy && !TR.pendingGive) {
-              processTrPlayerAction(matchingBot.id, "drop_card");
-              if (TR.pendingGive && TR.pendingGive.giverId === matchingBot.id) {
-                const targets = TR.players.filter(x => x.id !== matchingBot.id && !x.escaped);
-                if (targets.length) processTrPlayerAction(matchingBot.id, "give_shots", { targetId: targets[0].id });
-              }
-            }
-          }, myCard ? 2600 : 1000);
-        }
-      }
+      // Strictly NO auto-drop! Players must manually tap their matching card on their phone!
     }
 
     function renderTrPyramidBoard() {
@@ -12798,8 +13397,11 @@
           const targets = TR.players.filter(x => x.id !== me.id && !x.escaped);
           box.innerHTML = `<div class="text-center mb-8"><strong>${L("Wybierz kto pije", "Pick who drinks")} ${TR.pendingGive.shots}:</strong></div><div class="mw-vote-grid">${targets.map(t => `<button class="btn btn-gold btn-sm" onclick="processTrPlayerAction('${me.id}','give_shots',{targetId:'${t.id}'})">🥃 ${escapeHtml(t.name)}</button>`).join("")}</div>`;
         } else {
-          const canDrop = !!(slot && slot.revealed && !slot.claimedBy && me.hand.some(c => c.rank === slot.card.rank));
-          box.innerHTML = `<div class="text-dim text-center mb-8" style="font-size:0.74rem;">Twoje karty (Demo): ${me.hand.map(c=>c.label+c.suit).join(" ") || "BRAK 🏆"}</div>` + (canDrop ? `<button class="btn btn-emerald btn-block" onclick="processTrPlayerAction('${me.id}','drop_card')">⚡ ZUŻYJ KARTĘ ${slot.card.label}!</button>` : "");
+          const handBtns = me.hand.map(c => {
+            const matches = !!(slot && slot.revealed && !slot.claimedBy && c.rank === slot.card.rank);
+            return `<button type="button" class="tr-hand-card-btn ${matches ? "can-tap" : ""}" onclick="onTrDemoCardTap('${me.id}','${c.id}', this)">${renderCardHtml(c, "sm")}</button>`;
+          }).join("");
+          box.innerHTML = `<div class="text-dim text-center mb-8" style="font-size:0.74rem;">${L("Twoje karty — kliknij kartę, aby ją wyrzucić na Piramidę:", "Your cards — tap a matching card to drop it:")}</div><div class="tr-hand-bar">${handBtns || '<span class="pill emerald">🏆 BRAK KART</span>'}</div>`;
         }
       } else if (TR.phase === "rps") {
         box.classList.remove("hidden");
@@ -12857,6 +13459,33 @@
       }, 10000);
     }
 
+    function onTrDemoCardTap(pid, cardId, btnEl) {
+      const slot = TR.pyrCursor >= 0 ? TR.pyramidSlots[TR.pyrCursor] : null;
+      const p = TR.players.find(x => x.id === pid);
+      const card = p ? p.hand.find(c => c.id === cardId) : null;
+      if (!slot || !slot.revealed || slot.claimedBy || !card) return;
+      if (card.rank !== slot.card.rank) {
+        btnEl?.classList.remove("wrong-shake"); void btnEl?.offsetWidth; btnEl?.classList.add("wrong-shake");
+        SFX.refuse();
+        showToast(L(`Karta ${card.label} nie pasuje do ${slot.card.label} na Piramidzie!`, `Card ${card.label} doesn't match ${slot.card.label}!`));
+        return;
+      }
+      processTrPlayerAction(pid, "drop_card", { cardId });
+    }
+
+    function onTrGuestCardTap(cardId, cardRank, btnEl) {
+      const st = TR.guestState;
+      if (!st || st.phase !== "pyramid" || !st.pyrSlot || st.pyrSlot.claimedBy || st.escaped) return;
+      if (cardRank !== st.pyrSlot.card.rank) {
+        btnEl?.classList.remove("wrong-shake"); void btnEl?.offsetWidth; btnEl?.classList.add("wrong-shake");
+        SFX.refuse();
+        navigator.vibrate?.(40);
+        showToast(L("Ta karta nie pasuje do odkrytej karty na Piramidzie!", "That card doesn't match the Pyramid card!"));
+        return;
+      }
+      sendTrGuestAction("drop_card", { cardId });
+    }
+
     function sendTrGuestAction(action, payload = null) {
       if (TR.relay) {
         TR.relay.send({ type: "TR_ACTION", action, payload });
@@ -12874,8 +13503,14 @@
       showTrView("trViewGuest");
       document.getElementById("trGuestNameTitle").textContent = data.myName;
       document.getElementById("trGuestShotBadge").textContent = `🥃 ${data.myShots || 0}`;
+      const pyrCard = (data.phase === "pyramid" && data.pyrSlot && !data.pyrSlot.claimedBy && !data.escaped) ? data.pyrSlot.card : null;
       document.getElementById("trGuestHand").innerHTML = (data.myHand && data.myHand.length)
-        ? data.myHand.map(c => renderCardHtml(c, "sm")).join("")
+        ? data.myHand.map(c => {
+            if (data.phase === "pyramid" && !data.escaped) {
+              return `<button type="button" class="tr-hand-card-btn" onclick="onTrGuestCardTap('${c.id}', ${c.rank}, this)">${renderCardHtml(c, "sm")}</button>`;
+            }
+            return renderCardHtml(c, "sm");
+          }).join("")
         : `<span class="text-dim" style="font-size:0.78rem;">${data.escaped ? "🏆 " + L("Wygrałeś — brak kart!", "Escaped — 0 cards!") : "—"}</span>`;
 
       const fAlert = document.getElementById("trGuestFinaleAlert");
@@ -12907,8 +13542,9 @@
       } else if (data.phase === "pyramid" && data.needPickVictim) {
         const others = (data.activePlayers || []).filter(x => x.id !== data.myId);
         box.innerHTML = `<div class="text-center mb-8" style="font-weight:800; color:#FDE68A;">🎯 ${L("Wybierz kto pije", "Choose who drinks")} ${data.giveShots} ${shotWordForm(data.giveShots)}:</div><div class="mw-vote-grid">${others.map(o => `<button class="btn btn-gold btn-sm" onclick="sendTrGuestAction('give_shots',{targetId:'${o.id}'})">🥃 ${escapeHtml(o.name)}</button>`).join("")}</div>`;
-      } else if (data.phase === "pyramid" && data.canDropNow) {
-        box.innerHTML = `<button class="btn btn-emerald btn-block" style="padding:18px; font-size:1.1rem;" onclick="sendTrGuestAction('drop_card')">⚡ ${L("WYŁÓŻ KARTĘ", "DROP CARD")} ${data.pyrSlot.card.label}! (${data.pyrSlot.mode === 'give' ? '→' : '🥃'}${data.pyrSlot.shots})</button>`;
+      } else if (data.phase === "pyramid" && data.pyrSlot && !data.pyrSlot.claimedBy && !data.escaped) {
+        const lvlTxt = data.pyrSlot.mode === "give" ? `${L("Oddajesz", "Give")} ${data.pyrSlot.shots}🥃` : `${L("Pijesz", "Drink")} ${data.pyrSlot.shots}🥃`;
+        box.innerHTML = `<div class="notice warn text-center" style="font-weight:700;">🔺 ${L("Na Piramidzie:", "On Pyramid:")} <strong>${data.pyrSlot.card.label}${data.pyrSlot.card.suit}</strong> (${lvlTxt})<br/><span style="font-size:0.75rem; font-weight:500;">${L("Masz taką figurę? Naciśnij ją w swoich kartach powyżej jako pierwszy!", "Got a match? Tap the card in your hand above first!")}</span></div>`;
       } else if (data.isRpsContender) {
         box.innerHTML = `<div class="text-center mb-8" style="font-weight:800;">✊✋✌️ ${L("Dogrywka o uniknięcie Finału!", "RPS tiebreaker to escape Finale!")}</div><div class="row" style="justify-content:center;"><button class="btn btn-ghost" onclick="sendTrGuestAction('rps',{move:'rock'})">✊</button><button class="btn btn-ghost" onclick="sendTrGuestAction('rps',{move:'paper'})">✋</button><button class="btn btn-ghost" onclick="sendTrGuestAction('rps',{move:'scissors'})">✌️</button></div>`;
       } else if (data.isMyFinale) {

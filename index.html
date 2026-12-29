@@ -13,7 +13,7 @@
   <!-- Google Fonts: Syne + Plus Jakarta Sans + JetBrains Mono (tabular clock) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
 
   <!-- PeerJS (WebRTC) & QRCode.js via CDN (async + JS fallback loader so page never blocks) -->
   <script async src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
@@ -3026,6 +3026,361 @@
       animation: cardShake 0.3s ease;
     }
 
+
+    /* =================================================================
+     * 339 CLUB — BESPOKE LUXURY & EXECUTIVE PROFESSIONAL UI SYSTEM
+     * ================================================================= */
+    :root {
+      --bg: #050508;
+      --bg-2: #0B0B12;
+      --surface: rgba(16, 16, 26, 0.78);
+      --surface-strong: rgba(20, 20, 32, 0.96);
+      --border: rgba(255, 255, 255, 0.075);
+      --border-strong: rgba(255, 255, 255, 0.14);
+      --text: #F7F7FC;
+      --text-dim: #9D9DB8;
+      --text-muted: #686882;
+      --font-display: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --champagne: #E8CA82;
+      --champagne-soft: rgba(232, 202, 130, 0.14);
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse 85% 42% at 50% -12%, rgba(139, 92, 246, 0.17), transparent 60%),
+        radial-gradient(ellipse 50% 38% at 96% 92%, rgba(236, 72, 153, 0.11), transparent 60%),
+        radial-gradient(ellipse 40% 32% at 6% 65%, rgba(232, 202, 130, 0.06), transparent 60%),
+        #050508;
+      letter-spacing: -0.006em;
+    }
+
+    /* Subtle architectural grid texture behind ambient orbs */
+    .grain-overlay {
+      opacity: 0.24;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 25%, #000 10%, transparent 80%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 25%, #000 10%, transparent 80%);
+    }
+
+    .ambient-orb { opacity: 0.2; filter: blur(130px); }
+
+    /* Refined Frosted Top Header */
+    .app-header {
+      height: 66px;
+      background: rgba(6, 6, 10, 0.72);
+      backdrop-filter: blur(28px) saturate(175%);
+      -webkit-backdrop-filter: blur(28px) saturate(175%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03), 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+    .brand { gap: 10px; align-items: center; }
+    .brand-num {
+      height: 32px;
+      padding: 0 11px;
+      border-radius: 10px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.96rem;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #8B5CF6 0%, #D946EF 52%, #EC4899 100%);
+      box-shadow: 0 6px 20px -4px rgba(217, 70, 239, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+    }
+    .brand-word {
+      height: 32px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.18rem;
+      letter-spacing: -0.035em;
+      background: linear-gradient(95deg, #FFFFFF 0%, #E9D5FF 65%, #FBCFE8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .status-chip {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 5px 11px;
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: #C7C7DC;
+    }
+    .lang-toggle {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      padding: 3px;
+      border-radius: 11px;
+      height: 34px;
+    }
+    .lang-seg {
+      padding: 5px 7px;
+      font-size: 0.62rem;
+      letter-spacing: 0.04em;
+      border-radius: 7px;
+    }
+    .lang-seg.active {
+      background: linear-gradient(135deg, #8B5CF6, #EC4899);
+      box-shadow: 0 2px 12px rgba(139, 92, 246, 0.48), inset 0 1px 0 rgba(255,255,255,0.28);
+    }
+    .icon-btn {
+      width: 34px; height: 34px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Architectural Glass Cards with Specular Rim */
+    .card {
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.035) 0%, rgba(255, 255, 255, 0) 28%),
+        linear-gradient(168deg, rgba(19, 19, 31, 0.88) 0%, rgba(10, 10, 17, 0.94) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.085);
+      border-radius: 24px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow:
+        0 24px 60px -20px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 rgba(255, 255, 255, 0.11);
+    }
+    .card::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 24px; right: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.18), transparent);
+      pointer-events: none;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.28rem;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+    }
+    .section-sub {
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      line-height: 1.48;
+    }
+
+    /* Executive Tactile Buttons */
+    .btn {
+      border-radius: 14px;
+      padding: 12px 18px;
+      font-weight: 700;
+      font-size: 0.89rem;
+      letter-spacing: -0.01em;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #7C3AED 0%, #A855F7 48%, #EC4899 100%);
+      box-shadow: 0 10px 28px -8px rgba(168, 85, 247, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    }
+    .btn-primary:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 34px -8px rgba(236, 72, 153, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #FAF0CA 0%, #E8CA82 42%, #D4942A 100%);
+      color: #09090D;
+      box-shadow: 0 10px 28px -8px rgba(232, 202, 130, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+    .btn-gold:hover:not(:disabled) {
+      transform: translateY(-1px);
+      filter: brightness(1.04);
+    }
+    .btn-emerald {
+      background: linear-gradient(135deg, #34D399 0%, #059669 100%);
+      color: #031912;
+      box-shadow: 0 10px 26px -8px rgba(16, 185, 129, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.36);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      color: #EAEAF5;
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.085);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Sleek Pills, Chips & Mode Choice Cards */
+    .chip-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      background: rgba(255, 255, 255, 0.03);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #B4B4CC;
+    }
+    .chip-btn.gold {
+      background: rgba(232, 202, 130, 0.15);
+      border-color: rgba(232, 202, 130, 0.5);
+      color: #FAF0CA;
+    }
+    .pr-choice-card {
+      padding: 20px 14px;
+      border-radius: 18px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.015));
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+    .pr-choice-card:hover {
+      border-color: rgba(168, 85, 247, 0.55);
+      background: linear-gradient(160deg, rgba(139, 92, 246, 0.14), rgba(236, 72, 153, 0.06));
+      box-shadow: 0 14px 32px -12px rgba(139, 92, 246, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+    .qr-box {
+      background: radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.1), transparent 70%), rgba(8, 8, 14, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .qr-frame {
+      padding: 13px;
+      border-radius: 18px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.12);
+    }
+
+    /* Elevated Leaderboards & Player Items */
+    .player-item, .lb-row, .tea-roster-row {
+      background: rgba(255, 255, 255, 0.028);
+      border: 1px solid rgba(255, 255, 255, 0.075);
+      border-radius: 14px;
+    }
+    .lb-row.top1 {
+      background: linear-gradient(95deg, rgba(232, 202, 130, 0.16), rgba(255, 255, 255, 0.02));
+      border-color: rgba(232, 202, 130, 0.42);
+    }
+
+    /* Ultra-Clean Floating Dock Navigation */
+    .bottom-nav {
+      background: rgba(9, 9, 15, 0.86);
+      backdrop-filter: blur(30px) saturate(180%);
+      -webkit-backdrop-filter: blur(30px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 5px;
+      box-shadow:
+        0 24px 64px rgba(0, 0, 0, 0.88),
+        inset 0 1px 0 rgba(255, 255, 255, 0.11);
+    }
+    .nav-btn {
+      min-width: 70px;
+      padding: 8px 8px;
+      border-radius: 17px;
+      font-size: 0.62rem;
+      font-weight: 700;
+      color: rgba(165, 165, 192, 0.78);
+      transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-btn:hover:not(.active) {
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    /* TRAMWAJ FINALE: DECK COUNTER BAR & MISSED CARDS GALLERY */
+    .tr-fin-telemetry {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 12px 0 8px;
+    }
+    .tr-fin-stat {
+      padding: 9px 6px;
+      border-radius: 13px;
+      background: rgba(8, 8, 15, 0.76);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+    }
+    .tr-fin-stat .v {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #FFF;
+      line-height: 1.15;
+    }
+    .tr-fin-stat .l {
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+    .tr-fin-stat.deck-low {
+      border-color: rgba(239, 68, 68, 0.55);
+      background: rgba(127, 29, 29, 0.32);
+    }
+    .tr-fin-stat.deck-low .v { color: #FCA5A5; }
+    .tr-deck-meter {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .tr-deck-meter-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #EF4444, #F59E0B, #10B981);
+      transition: width 0.35s ease;
+    }
+    .tr-wrong-panel {
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 16px;
+      background: rgba(10, 8, 16, 0.78);
+      border: 1px solid rgba(239, 68, 68, 0.32);
+      text-align: left;
+    }
+    .tr-wrong-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FCA5A5;
+    }
+    .tr-wrong-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      justify-content: flex-start;
+    }
+    .tr-wrong-chip {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      padding: 5px;
+      border-radius: 11px;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+    }
+    .tr-wrong-meta {
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      font-weight: 800;
+      color: #FECACA;
+      line-height: 1;
+    }
+    .playing-card.xs {
+      width: 36px;
+      height: 50px;
+      font-size: 0.72rem;
+      border-radius: 6px;
+    }
+
   </style>
 </head>
 <body>
@@ -4450,17 +4805,38 @@
           </div>
 
           <div id="trFinaleWrap" class="hidden">
-            <div class="losers-tax-card" style="padding:16px 12px;">
-              <div class="losers-tax-badge">🚨 FINAŁ TRAMWAJU • 1 TALIA</div>
+            <div class="losers-tax-card" style="padding:18px 14px;">
+              <div class="losers-tax-badge">🚨 FINAŁ TRAMWAJU • 1 TALIA (54 KARTY)</div>
               <div class="losers-tax-title" id="trFinalePassengerName">—</div>
-              <p class="text-dim mt-8" id="trFinaleRuleSub">Karta #1: Czarne/Czerwone • Karty #2–#10: Wyżej/Niżej • Pomyłka = shot i powrót na start!</p>
-              <div class="row mt-8" style="justify-content:center;">
-                <span class="pill gold" id="trFinaleProgressPill">Karta 1 / 10</span>
-                <span class="pill all" id="trFinaleDeckPill">Talia: 44</span>
-                <span class="pill danger" id="trFinaleShotsPill">🥃 0</span>
+              <p class="text-dim mt-8" id="trFinaleRuleSub">Karta #1: Czarne/Czerwone • #2–#10: Wyżej/Niżej (taka sama figura zawsze wchodzi!) • Pomyłka = shot i powrót na start!</p>
+
+              <div class="tr-fin-telemetry">
+                <div class="tr-fin-stat">
+                  <div class="v" id="trFinaleProgressPill" style="color:#F6DC9D;">1 / 10</div>
+                  <div class="l">Pozycja</div>
+                </div>
+                <div class="tr-fin-stat" id="trFinaleDeckStatBox">
+                  <div class="v" id="trFinaleDeckPill">44</div>
+                  <div class="l">Pozostałe karty</div>
+                </div>
+                <div class="tr-fin-stat">
+                  <div class="v" id="trFinaleShotsPill" style="color:#FCA5A5;">🥃 0</div>
+                  <div class="l">Shoty</div>
+                </div>
               </div>
+              <div class="tr-deck-meter"><div class="tr-deck-meter-fill" id="trFinaleDeckBar" style="width:100%;"></div></div>
+
               <div class="tr-finale-track" id="trFinaleTrack"></div>
               <div id="trFinaleDemoBtns" class="hidden mt-8"></div>
+
+              <!-- History of Wrongly Guessed Cards in Finale -->
+              <div id="trFinaleWrongWrap" class="tr-wrong-panel hidden">
+                <div class="tr-wrong-head">
+                  <span>❌ Wcześniejsze błędne karty w Finale</span>
+                  <span id="trFinaleWrongCountBadge">0</span>
+                </div>
+                <div class="tr-wrong-list" id="trFinaleWrongList"></div>
+              </div>
             </div>
           </div>
 
@@ -4492,10 +4868,23 @@
             </div>
           </div>
           <div id="trGuestFinaleAlert" class="notice err text-center hidden" style="font-weight:800; font-size:0.95rem;">🚨 FINAŁ TRAMWAJU!</div>
+          <div id="trGuestFinaleMeta" class="hidden">
+            <div class="row-between mb-8" style="padding:8px 12px; border-radius:12px; background:rgba(8,8,15,0.75); border:1px solid rgba(232,202,130,0.28);">
+              <span style="font-size:0.74rem; font-weight:700; color:#F6DC9D;" id="trGuestFinPosLbl">Karta 1 / 10</span>
+              <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:800; color:#fff;" id="trGuestFinDeckLbl">🃏 Pozostało: 44</span>
+            </div>
+          </div>
           <div class="text-dim text-center" style="font-size:0.7rem; text-transform:uppercase; letter-spacing:0.1em; font-weight:700;">Twoje karty</div>
           <div class="tr-hand-bar" id="trGuestHand"></div>
           <div id="trGuestActionBox" class="mt-12"></div>
           <div id="trGuestResultFlash" class="notice text-center hidden mt-12"></div>
+          <div id="trGuestWrongWrap" class="tr-wrong-panel hidden">
+            <div class="tr-wrong-head">
+              <span>❌ Błędne karty w Finale</span>
+              <span id="trGuestWrongCount">0</span>
+            </div>
+            <div class="tr-wrong-list" id="trGuestWrongList"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -12772,6 +13161,8 @@
       finaleStacks: [],     // array of 10 arrays of cards (top card = stack[stack.length - 1])
       finalePos: 0,         // 0..9
       finaleRevealed: [],   // booleans[10]
+      finaleWrongCards: [], // [{ card, slotNum, guess }]
+      finaleLocked: false,
       finaleOutcome: "",
       // Guest state
       guestState: null
@@ -12806,6 +13197,8 @@
       TR.finaleStacks = [];
       TR.finalePos = 0;
       TR.finaleRevealed = [];
+      TR.finaleWrongCards = [];
+      TR.finaleLocked = false;
       TR.guestState = null;
       setPrNotice("trConnNotice", "");
       setPrNotice("trJoinStatus", "");
@@ -12901,6 +13294,8 @@
           finalePlayerName: TR.finalePlayerId ? (TR.players.find(x => x.id === TR.finalePlayerId)?.name || "") : "",
           isMyFinale: TR.phase === "finale" && TR.finalePlayerId === p.id,
           finalePos: TR.finalePos,
+          finaleDeckRemaining: TR.finaleDeck.length,
+          finaleWrongCards: TR.finaleWrongCards.slice(-24),
           finalePrevCard: (TR.phase === "finale" && TR.finalePos > 0) ? TR.finaleStacks[TR.finalePos - 1].slice(-1)[0] : null,
           flashMsg: extraFlash && extraFlash.pid === p.id ? extraFlash.text : null
         });
@@ -12996,7 +13391,8 @@
           ok = (action === "red" && card.color === "red") || (action === "black" && card.color === "black");
         } else if (TR.phase === "r2") {
           const prev = p.hand[0].rank;
-          ok = (action === "higher" && card.rank > prev) || (action === "lower" && card.rank < prev);
+          // Equal rank (e.g. two 4s in a row) is ALWAYS accepted regardless of Higher or Lower!
+          ok = card.rank === prev || (action === "higher" && card.rank > prev) || (action === "lower" && card.rank < prev);
         } else if (TR.phase === "r3") {
           const lo = Math.min(p.hand[0].rank, p.hand[1].rank);
           const hi = Math.max(p.hand[0].rank, p.hand[1].rank);
@@ -13254,6 +13650,15 @@
     }
 
     // PHASE 3: 10-CARD SOLITAIRE FINALE (SINGLE 54-CARD DECK)
+    function renderTrWrongCardsHtml(items) {
+      if (!items || !items.length) return "";
+      const guessIcons = { red: "♥♦", black: "♠♣", higher: "⬆", lower: "⬇" };
+      return items.map(it => {
+        const g = guessIcons[it.guess] || "✕";
+        return `<div class="tr-wrong-chip">${renderCardHtml(it.card, "xs")}<span class="tr-wrong-meta">#${it.slotNum} ${g}</span></div>`;
+      }).join("");
+    }
+
     function startTrFinale(loserId) {
       TR.phase = "finale";
       TR.finalePlayerId = loserId;
@@ -13261,6 +13666,8 @@
       TR.finaleDeck = buildTramDeck(1);
       TR.finaleStacks = Array.from({ length: 10 }, () => [TR.finaleDeck.pop()]);
       TR.finaleRevealed = Array(10).fill(false);
+      TR.finaleWrongCards = [];
+      TR.finaleLocked = false;
       TR.finalePos = 0;
       const loser = TR.players.find(p => p.id === loserId);
       document.getElementById("trFinalePassengerName").textContent = loser ? loser.name : "—";
@@ -13273,9 +13680,14 @@
 
     function renderTrFinaleBoard() {
       const p = TR.players.find(x => x.id === TR.finalePlayerId);
-      document.getElementById("trFinaleProgressPill").textContent = `${L("Karta", "Card")} ${Math.min(10, TR.finalePos + 1)} / 10`;
-      document.getElementById("trFinaleDeckPill").textContent = `${L("Talia", "Deck")}: ${TR.finaleDeck.length}`;
+      const rem = TR.finaleDeck.length;
+      document.getElementById("trFinaleProgressPill").textContent = `${Math.min(10, TR.finalePos + 1)} / 10`;
+      document.getElementById("trFinaleDeckPill").textContent = `${rem} ${L("kart", "cards")}`;
+      document.getElementById("trFinaleDeckStatBox").classList.toggle("deck-low", rem <= 10);
+      const bar = document.getElementById("trFinaleDeckBar");
+      if (bar) bar.style.width = `${Math.max(0, Math.min(100, Math.round((rem / 44) * 100)))}%`;
       document.getElementById("trFinaleShotsPill").textContent = `🥃 ${p ? p.shots : 0}`;
+
       const track = document.getElementById("trFinaleTrack");
       track.innerHTML = TR.finaleStacks.map((stack, idx) => {
         const isCurrent = idx === TR.finalePos;
@@ -13291,9 +13703,22 @@
         }).join("");
         return `<div class="tr-fin-slot"><span class="tr-fin-slot-num">#${idx + 1}</span><div class="tr-fin-stack">${cardsHtml}</div></div>`;
       }).join("");
+
+      const wrongWrap = document.getElementById("trFinaleWrongWrap");
+      const wrongList = document.getElementById("trFinaleWrongList");
+      const wrongBadge = document.getElementById("trFinaleWrongCountBadge");
+      if (TR.finaleWrongCards.length > 0) {
+        wrongWrap.classList.remove("hidden");
+        wrongBadge.textContent = String(TR.finaleWrongCards.length);
+        wrongList.innerHTML = renderTrWrongCardsHtml(TR.finaleWrongCards);
+      } else {
+        wrongWrap.classList.add("hidden");
+        wrongList.innerHTML = "";
+      }
     }
 
     function processTrFinaleGuess(action) {
+      if (TR.finaleLocked) return;
       const p = TR.players.find(x => x.id === TR.finalePlayerId);
       if (!p) return;
       const pos = TR.finalePos;
@@ -13302,11 +13727,14 @@
       TR.lastCard = topCard;
 
       let ok = false;
+      let wasTie = false;
       if (pos === 0) {
         ok = (action === "red" && topCard.color === "red") || (action === "black" && topCard.color === "black");
       } else {
         const prevTop = TR.finaleStacks[pos - 1][TR.finaleStacks[pos - 1].length - 1];
-        ok = (action === "higher" && topCard.rank > prevTop.rank) || (action === "lower" && topCard.rank < prevTop.rank);
+        // Equal rank (e.g. 4 after 4) ALWAYS passes regardless of Higher or Lower!
+        wasTie = topCard.rank === prevTop.rank;
+        ok = wasTie || (action === "higher" && topCard.rank > prevTop.rank) || (action === "lower" && topCard.rank < prevTop.rank);
       }
 
       if (ok) {
@@ -13318,21 +13746,24 @@
           finishTrGame();
           return;
         }
-        document.getElementById("trLiveBanner").textContent = `✓ ${topCard.label}${topCard.suit}! ${L("Kolejna karta", "Next card")} #${TR.finalePos + 1} (${L("Wyżej/Niżej", "Higher/Lower")})`;
+        const tieTag = wasTie ? ` (${L("taka sama figura — zaliczone!", "same rank — accepted!")})` : "";
+        document.getElementById("trLiveBanner").textContent = `✓ ${topCard.label}${topCard.suit}${tieTag}! ${L("Kolejna karta", "Next card")} #${TR.finalePos + 1} (${L("Wyżej/Niżej", "Higher/Lower")})`;
         renderTrHostView();
-        trSyncAllGuests({ pid: p.id, text: `✓ ${topCard.label}${topCard.suit} → #${TR.finalePos + 1}` });
+        trSyncAllGuests({ pid: p.id, text: `✓ ${topCard.label}${topCard.suit}${tieTag} → #${TR.finalePos + 1}` });
       } else {
+        TR.finaleLocked = true;
         p.shots += 1;
+        TR.finaleWrongCards.push({ card: topCard, slotNum: pos + 1, guess: action });
         SFX.refuse();
         trFlashSeat(p, "drink");
         document.getElementById("trLiveBanner").textContent = `🥃 ${L("PUDŁO na karcie", "MISS on card")} #${pos + 1} (${topCard.label}${topCard.suit})! ${L("Shot i powrót na start!", "Shot & back to #1!")}`;
         renderTrHostView();
-        trSyncAllGuests({ pid: p.id, text: `🥃 ${L("Pudło! Shot i powrót na #1!", "Miss! Shot & back to #1!")}` });
+        trSyncAllGuests({ pid: p.id, text: `🥃 ${L("Pudło!", "Miss!")} (${topCard.label}${topCard.suit}) ${L("Shot i powrót na #1!", "Shot & back to #1!")}` });
 
         // After brief beat so player sees the card, stack new cards Solitaire-style & reset to #1!
         setTimeout(() => {
+          TR.finaleLocked = false;
           if (TR.phase !== "finale") return;
-          // Need fresh card on every revealed slot from 0..pos (at least slot 0 & failed slot)
           for (let s = 0; s <= pos; s++) {
             const nxt = TR.finaleDeck.pop();
             if (!nxt) {
@@ -13514,13 +13945,28 @@
         : `<span class="text-dim" style="font-size:0.78rem;">${data.escaped ? "🏆 " + L("Wygrałeś — brak kart!", "Escaped — 0 cards!") : "—"}</span>`;
 
       const fAlert = document.getElementById("trGuestFinaleAlert");
+      const fMeta = document.getElementById("trGuestFinaleMeta");
+      const gWrongWrap = document.getElementById("trGuestWrongWrap");
       if (data.phase === "finale") {
         fAlert.classList.remove("hidden");
         fAlert.textContent = data.isMyFinale
           ? `🚨 ${L("FINAŁ! TO TY JEDZIESZ TRAMWAJEM!", "FINALE! YOU ARE RIDING THE TRAM!")}`
           : `🚨 ${L("FINAŁ! Tramwajem jedzie:", "FINALE! Riding the Tram:")} ${data.finalePlayerName}`;
+        fMeta.classList.remove("hidden");
+        document.getElementById("trGuestFinPosLbl").textContent = `${L("Karta", "Card")} ${Math.min(10, (data.finalePos || 0) + 1)} / 10`;
+        document.getElementById("trGuestFinDeckLbl").textContent = `🃏 ${L("Pozostało w talii:", "Cards left:")} ${data.finaleDeckRemaining ?? 0}`;
+        const wrongs = data.finaleWrongCards || [];
+        if (wrongs.length > 0) {
+          gWrongWrap.classList.remove("hidden");
+          document.getElementById("trGuestWrongCount").textContent = String(wrongs.length);
+          document.getElementById("trGuestWrongList").innerHTML = renderTrWrongCardsHtml(wrongs);
+        } else {
+          gWrongWrap.classList.add("hidden");
+        }
       } else {
         fAlert.classList.add("hidden");
+        fMeta.classList.add("hidden");
+        gWrongWrap.classList.add("hidden");
       }
 
       if (data.flashMsg) {
